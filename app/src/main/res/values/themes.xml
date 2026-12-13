@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CampusEvents" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#16254B</item>
+        <item name="colorPrimaryDark">#0F1A36</item>
+        <item name="colorAccent">#E5A918</item>
+        <item name="android:windowBackground">#F5F7FC</item>
+    </style>
+</resources>
