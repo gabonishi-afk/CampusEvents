@@ -82,6 +82,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
                 android:background="@drawable/bg_input"
+                android:digits="0123456789"
                 android:hint="e.g., 40"
                 android:importantForAutofill="no"
                 android:inputType="number"

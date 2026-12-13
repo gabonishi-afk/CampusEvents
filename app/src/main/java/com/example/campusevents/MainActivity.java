@@ -34,16 +34,21 @@ public class MainActivity extends AppCompatActivity {
                 eventInput.requestFocus();
                 return;
             }
+            if (!title.matches("[A-Za-z0-9 ]+")) {
+                eventInput.setError("Use letters, numbers, and spaces only");
+                eventInput.requestFocus();
+                return;
+            }
 
             String rawSeats = seatInput.getText().toString().trim();
             int seats;
             try {
                 seats = Integer.parseInt(rawSeats);
-                if (seats < 0) {
+                if (seats < 1 || seats > 40) {
                     throw new NumberFormatException();
                 }
             } catch (NumberFormatException e) {
-                seatInput.setError("Enter a whole number of 0 or more");
+                seatInput.setError("Enter a whole number from 1 to 40");
                 seatInput.requestFocus();
                 return;
             }
